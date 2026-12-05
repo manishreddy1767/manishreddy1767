@@ -1,7 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 52" width="840" height="52" role="img" aria-label="stack">
-<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58A6FF"/><stop offset="1" stop-color="#A371F7"/></linearGradient>
-<linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58A6FF" stop-opacity=".7"/><stop offset="0.5" stop-color="#A371F7" stop-opacity=".35"/><stop offset="1" stop-color="#A371F7" stop-opacity="0"/></linearGradient></defs>
-<text x="6" y="32" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="20" font-weight="700"><tspan fill="url(#a)">$</tspan><tspan fill="#E6EDF3"> tech_stack</tspan></text>
-<text x="834" y="32" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#6E7681">// what I work with</text>
-<rect x="0" y="44" width="840" height="1.5" fill="url(#l)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 98" width="840" height="98" role="img" aria-label="stack">
+<defs>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58A6FF"/><stop offset="1" stop-color="#A371F7"/></linearGradient>
+<clipPath id="c"><rect width="840" height="98" rx="9"/></clipPath>
+</defs>
+<style>.mono{font-family:Consolas,'Cascadia Mono','Lucida Console',ui-monospace,Menlo,'Liberation Mono',monospace}.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#c)">
+<rect width="840" height="98" fill="#0C0C0C"/>
+<rect width="840" height="36" fill="#1F1F1F"/>
+<g transform="translate(18,18) rotate(45)"><rect x="-7" y="-7" width="14" height="14" rx="2.5" fill="#F05133"/></g>
+<g fill="#fff"><circle cx="18" cy="13.5" r="1.7"/><circle cx="18" cy="22.5" r="1.7"/><circle cx="22.5" cy="18" r="1.7"/></g>
+<path d="M18 13.5 V22.5 M18 18 H22.5" stroke="#fff" stroke-width="1.3" fill="none"/>
+<text x="40" y="23" class="sans" font-size="12.5" fill="#E6E6E6">MINGW64:/c/Users/manish/tech_stack</text>
+<g stroke="#E6E6E6" stroke-width="1" fill="none">
+<path d="M720 18.5 h10"/><rect x="765.5" y="13.5" width="10" height="10"/><path d="M812 13 l10 10 M822 13 l-10 10"/>
+</g>
+<line x1="0" y1="36.5" x2="840" y2="36.5" stroke="#2B2B2B"/>
+<text x="28" y="62" class="mono" font-size="14"><tspan fill="#16C60C">manish@dev</tspan> <tspan fill="#D670D6">MINGW64</tspan> <tspan fill="#F9F1A5">~/tech_stack</tspan> <tspan fill="#61D6D6">(main)</tspan></text><text x="28" y="84" class="mono" font-size="14" fill="#BFBFBF">$ cat stack.txt</text><text x="816" y="84" text-anchor="end" class="mono" font-size="13" fill="#6E6E6E"># what I work with</text>
+</g>
+<rect x="0.5" y="0.5" width="839" height="97" rx="9" fill="none" stroke="#3A3A3A"/>
 </svg>
