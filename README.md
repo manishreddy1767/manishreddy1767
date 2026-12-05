@@ -146,7 +146,18 @@ A shared place for families to coordinate care for aging parents: medicines, app
 
 <br/>
 
-<img src="assets/section-activity.svg" alt="github activity" width="100%" />
+<div align="center">
+
+<img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%" />
+<img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commits" width="49%" />
+
+<img src="https://streak-stats.demolab.com/?user=manishreddy1767&background=0D1117&border=30363D&stroke=30363D&ring=A371F7&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681&border_radius=12" alt="GitHub streak" />
+
+<img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile overview" />
+
+<img src="https://raw.githubusercontent.com/manishreddy1767/manishreddy1767/output/github-snake-dark.svg" alt="Contribution snake" width="100%" />
+
+</div>
 
 <div align="center">
 
