@@ -1,290 +1,227 @@
-<!-- =========================================================
-     HERO BANNER
-     ========================================================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f23,50:1a1a2e,100:16213e&height=220&section=header&text=Manish%20Reddy&fontSize=48&fontColor=00d4aa&fontAlignY=45&font=Orbitron&fontWeight=700&animation=fadeIn" width="100%"/>
+<img src="assets/terminal-banner.gif" alt="Manish Reddy terminal banner" width="100%" />
 
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=1200&color=00D4AA&center=true&vCenter=true&width=800&lines=Aspiring+AI%2FML+Engineer;Building+Intelligent+Systems;Machine+Learning+%E2%80%A2+Deep+Learning+%E2%80%A2+GenAI;Python+%E2%80%A2+PyTorch+%E2%80%A2+LLMs+%E2%80%A2+RAG+%E2%80%A2+NLP" alt="Typing animation"/>
-
-<br><br>
+<h1>Manish Reddy</h1>
 
 <a href="https://github.com/manishreddy1767">
-  <img src="https://img.shields.io/badge/GitHub-00D4AA?style=for-the-badge&logo=github&logoColor=0f0f23" alt="GitHub"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Aspiring+AI%2FML+Engineer;Building+RAG+systems+%26+LLM+applications;Exploring+hallucination+detection+%26+evaluation;Local-first+AI+%7C+Hyderabad%2C+India" alt="Typing SVG" />
 </a>
 
-<a href="https://linkedin.com/in/manish-reddy-70ab3b34">
-  <img src="https://img.shields.io/badge/LinkedIn-00D4AA?style=for-the-badge&logo=linkedin&logoColor=0f0f23" alt="LinkedIn"/>
-</a>
+<br/>
 
-<a href="https://manish-reddy.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=google-chrome&logoColor=0f0f23" alt="Portfolio"/>
-</a>
-
-<a href="mailto:manishreddy1767@gmail.com">
-  <img src="https://img.shields.io/badge/Email-00D4AA?style=for-the-badge&logo=gmail&logoColor=0f0f23" alt="Email"/>
-</a>
+<a href="https://manishreddy1767.github.io/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=githubpages&logoColor=58A6FF" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/manishreddy1767/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+<a href="mailto:manishreddy1767@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 
 </div>
 
 ---
 
-<!-- =========================================================
-     ABOUT ME
-     ========================================================= -->
-
-## 👋 About Me
+## 👋 About
 
 <table>
 <tr>
+<td valign="top">
 
-<td width="65%" valign="top">
+I build and experiment with AI systems, with a focus on **LLMs, retrieval-augmented generation, and AI agents**. I like opening up how these systems work, then turning that understanding into practical applications.
 
-**Aspiring AI/ML Engineer** • B.Tech CSE (2024–2028) at **Vardhaman College of Engineering, Hyderabad** • **CGPA: 9.03/10**
+**What I'm exploring right now**
 
-I build practical AI/ML systems — from vulnerability detection using Graph Neural Networks to RAG-based enterprise knowledge assistants and multimodal notification prioritization.
+- 🔎 Adaptive retrieval and claim-level **hallucination detection**
+- 🧠 **Local LLM** deployment and memory systems
+- 🛡️ Machine learning for **software security**
+- 👁️ Computer vision and deep learning fundamentals
 
-### My Focus
-
-- 🧠 **Machine Learning & Deep Learning** — PyTorch, Scikit-learn, neural architectures
-- 🤖 **Generative AI & LLMs** — RAG, embeddings, semantic search, local models
-- 📝 **NLP & Multimodal AI** — text classification, document understanding
-- 🕸️ **Graph ML & Code Intelligence** — code representation, vulnerability detection, GNNs
-- 🌐 **AI Application Development** — FastAPI, React, AI-powered services
-
-I practice **DSA** regularly using Python, C++, and Java, and enjoy turning research ideas into working systems.
-
-Open to **AI/ML internships, research collaborations, hackathons, and impactful projects.**
+📍 Hyderabad, India
 
 </td>
+<td width="280" align="center">
 
-<td width="35%" align="center" valign="middle">
-
-<img src="./assets/Programmer.gif"
-     width="280"
-     alt="Animated programmer"/>
+<img src="assets/Programmer.gif" alt="Programmer" width="260" />
 
 </td>
-
 </tr>
 </table>
 
 ---
 
-<!-- =========================================================
-     SKILLS & TECHNOLOGIES
-     ========================================================= -->
-
-## 🛠️ Skills & Technologies
-
-### 🧠 AI / Machine Learning
-
-`Python` `PyTorch` `Scikit-learn` `NumPy` `Pandas` `Matplotlib`
-
-### 🤖 Generative AI
-
-`LLMs` `RAG` `Embeddings` `Semantic Search` `NLP` `FAISS` `Ollama`
-
-### 🕸️ Graph ML & Code Intelligence
-
-`Graph Neural Networks` `PyTorch Geometric` `NetworkX` `Source Code Analysis` `Vulnerability Detection`
-
-### 💻 Programming
-
-`Python` `C++` `Java` `C` `SQL` `JavaScript`
-
-### 🌐 AI Application Development
-
-`FastAPI` `React` `Streamlit` `REST APIs` `Vite`
-
-### 🗄️ Databases & Tools
-
-`MySQL` `SQLite` `Git` `GitHub` `VS Code` `Jupyter Notebook` `Google Colab` `Linux`
-
----
-
-<!-- =========================================================
-     FEATURED PROJECTS
-     ========================================================= -->
-
 ## 🚀 Featured Projects
 
-### 🛡️ CodeSentinel AI
+<p align="center">
+  <a href="#1-claim-aware-adaptive-rag">Claim-Aware Adaptive RAG</a> •
+  <a href="#2-codesentinel-ai">CodeSentinel AI</a> •
+  <a href="#3-digime--digital-me">DigiMe</a> •
+  <a href="#4-carenest">CareNest</a>
+</p>
 
-**AI-powered source-code vulnerability detection using Graph Neural Networks**
+### 1. Claim-Aware Adaptive RAG
 
-| | |
-|---|---|
-| **Problem** | Detect security vulnerabilities in source code at scale |
-| **Solution** | Graph-based code representation with GNNs, PrimeVul preprocessing, deduplication, repository-aware splitting and validation |
-| **Key Technologies** | `Python` `PyTorch` `PyTorch Geometric` `NetworkX` `GNNs` `PrimeVul` |
-| **Repo** | [GitHub Repository](https://github.com/manishreddy1767/codesentinel-ai) |
+A research-oriented Retrieval-Augmented Generation system that improves the reliability of LLM answers through **adaptive retrieval** and **claim-level hallucination verification**.
 
----
+- Adaptive, budget-aware evidence retrieval
+- Claim-level hallucination verification
+- Answer verification and revision loop
+- Answerability gating
+- Local LLM-based answer generation
+- Evaluated on the **RAGTruth** dataset
 
-### 🧠 PingSense
+**Sentence-level F1 on RAGTruth**
 
-**AI-powered message and notification prioritization system**
+| Verifier | Sentence F1 |
+|:--|:--:|
+| **Fine-tuned verifier (ours)** | **0.44** |
+| MiniCheck | 0.36 |
+| HHEM | 0.31 |
 
-| | |
-|---|---|
-| **Problem** | Reduce notification overload by intelligently classifying message urgency |
-| **Solution** | Multimodal AI pipeline using text classification, semantic embeddings, confidence scoring and contextual understanding |
-| **Key Technologies** | `Python` `PyTorch` `Sentence-Transformers` `FAISS` `Scikit-learn` `Streamlit` |
-| **Repo** | [GitHub Repository](https://github.com/manishreddy1767/PingSense) |
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
+![Streamlit](https://img.shields.io/badge/Streamlit-0D1117?style=flat-square&logo=streamlit&logoColor=FF4B4B)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-0D1117?style=flat-square&logo=huggingface&logoColor=FFD21E)
+![MiniLM](https://img.shields.io/badge/all--MiniLM--L6--v2-0D1117?style=flat-square)
+![Local LLMs](https://img.shields.io/badge/Local_LLMs-0D1117?style=flat-square)
+![RAGTruth](https://img.shields.io/badge/RAGTruth-0D1117?style=flat-square)
 
----
-
-### 📚 AI Company Brain
-
-**Private/local RAG-based enterprise knowledge assistant**
-
-| | |
-|---|---|
-| **Problem** | Enable secure, citation-backed Q&A over organizational documents |
-| **Solution** | Document ingestion, embeddings, semantic search, local LLM inference, role-based access and source citations |
-| **Key Technologies** | `FastAPI` `React` `RAG` `LLMs` `Embeddings` `Semantic Search` `Vector DB` `Vite` |
-| **Repo** | [GitHub Repository](https://github.com/manishreddy1767/AI-COMPANY-BRAIN) |
-
----
-
-### 🎟️ Event Ticketing System
-
-**Full-stack event booking platform**
-
-| | |
-|---|---|
-| **Problem** | End-to-end event management and digital ticketing |
-| **Solution** | Authentication, QR-based tickets, event management and analytics dashboard |
-| **Key Technologies** | `Node.js` `Express` `EJS` `MongoDB` `JavaScript` |
-| **Repo** | [GitHub Repository](https://github.com/manishreddy1767/event-ticketing-system) |
-
----
-
-<!-- =========================================================
-     DSA
-     ========================================================= -->
-
-## 🧩 DSA & Problem Solving
-
-<details open>
-
-<summary><b>📈 LeetCode Practice</b> — 376+ Solutions</summary>
-
-<br>
-
-**Languages:** `Python` `C++` `Java`
-
-**Topics Covered:**
-
-- Arrays & Hash Tables
-- Two Pointers & Sliding Window
-- Binary Search
-- Linked Lists
-- Dynamic Programming
-- Strings
-- Trees & Graphs
-- Greedy & Math
-- Bit Manipulation
-- Game Theory
-
-**Repository:** [LeetCode Solutions](https://github.com/manishreddy1767/Leetcode-Solutions)
-
-</details>
-
----
-
-<!-- =========================================================
-     CURRENTLY EXPLORING
-     ========================================================= -->
-
-## 🚀 Currently Exploring
-
-<div align="center">
-
-`Machine Learning` · `Deep Learning` · `Generative AI` · `LLM Applications` · `RAG` · `NLP` · `Multimodal AI` · `Graph Neural Networks` · `Agentic AI` · `Code Intelligence` · `DSA`
-
-</div>
-
----
-
-<!-- =========================================================
-     GITHUB CONTRIBUTION SNAKE
-     ========================================================= -->
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img
-  src="https://raw.githubusercontent.com/manishreddy1767/manishreddy1767/output/github-contribution-grid-snake-dark.svg"
-  alt="GitHub contribution snake animation"
-  width="100%">
-
-</div>
-
-<details>
-<summary><b>How this works</b></summary>
-
-<br>
-
-Generated automatically using **GitHub Actions** and published to the `output` branch.
-
-</details>
-
-<!-- =========================================================
-     TERMINAL
-     ========================================================= -->
-
-## 🎮 Terminal
-
-<div align="center">
-
-<img src="./assets/terminal-banner.gif"
-     alt="Animated developer terminal"
-     width="90%"/>
-
-</div>
+🔗 **[View repository →](https://github.com/manishreddy1767/claim-aware-adaptive-rag)**
 
 <br/>
 
+### 2. CodeSentinel AI
+
+An AI-powered **source code vulnerability detection** project for C/C++ programs, sitting at the intersection of machine learning, code intelligence, and software security.
+
+- Graph Neural Networks (GNNs) for code structure
+- GraphCodeBERT for source code representation
+- Vulnerability detection on C/C++ code
+- **PrimeVul** dataset
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
+![GNN](https://img.shields.io/badge/GNNs-0D1117?style=flat-square)
+![GraphCodeBERT](https://img.shields.io/badge/GraphCodeBERT-0D1117?style=flat-square&logo=huggingface&logoColor=FFD21E)
+![PrimeVul](https://img.shields.io/badge/PrimeVul-0D1117?style=flat-square)
+![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-0D1117?style=flat-square&logo=cplusplus&logoColor=00599C)
+
+🔗 **Repository:** _link coming soon_ <!-- TODO: replace with the CodeSentinel AI repo URL -->
+
+<br/>
+
+### 3. DigiMe – Digital Me
+
+A **local-first personal AI assistant** with persistent memory, voice interaction, and an animated avatar. Conversations, memory, and inference all run on your own machine.
+
+- Local LLM conversations (Ollama + Qwen3 4B)
+- Persistent memory with **user-approved** storage
+- Semantic memory retrieval (MiniLM embeddings + SQLite FTS5)
+- Voice input (faster-whisper) and output (Kokoro TTS)
+- Animated 3D avatar interface (Three.js)
+- Personality settings
+- Privacy-conscious architecture
+
+![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6)
+![Three.js](https://img.shields.io/badge/Three.js-0D1117?style=flat-square&logo=threedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688)
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
+![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=003B57)
+![Ollama](https://img.shields.io/badge/Ollama-0D1117?style=flat-square&logo=ollama&logoColor=white)
+![Qwen3](https://img.shields.io/badge/Qwen3_4B-0D1117?style=flat-square)
+![Kokoro TTS](https://img.shields.io/badge/Kokoro_TTS-0D1117?style=flat-square)
+![faster-whisper](https://img.shields.io/badge/faster--whisper-0D1117?style=flat-square)
+
+🔗 **Repository:** _link coming soon_ <!-- TODO: add DigiMe repo URL if you have one; otherwise keep or remove this line -->
+
+<br/>
+
+### 4. CareNest
+
+> **[PLACEHOLDER — add a 1–2 sentence description of CareNest here]**
+
+- **[Add key feature 1]**
+- **[Add key feature 2]**
+- **[Add key feature 3]**
+
+**Tech stack:** _[add technologies used]_ <!-- TODO: add badges once the stack is confirmed -->
+
+🔗 **Repository:** _link coming soon_ <!-- TODO: replace with the CareNest repo URL -->
+
 ---
 
-<!-- =========================================================
-     FOOTER
-     ========================================================= -->
+## 🧰 Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00)
+![C](https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C++-0D1117?style=flat-square&logo=cplusplus&logoColor=00599C)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
+
+**AI / Machine Learning**
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=013243)
+![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=150458)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-0D1117?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-0D1117?style=flat-square)
+![OCR](https://img.shields.io/badge/OCR-0D1117?style=flat-square)
+![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-0D1117?style=flat-square)
+![Data Preprocessing](https://img.shields.io/badge/Data_Preprocessing-0D1117?style=flat-square)
+
+**Generative AI / LLMs**
+
+![LLMs](https://img.shields.io/badge/LLMs-0D1117?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-0D1117?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-0D1117?style=flat-square)
+![Semantic Search](https://img.shields.io/badge/Semantic_Search-0D1117?style=flat-square)
+![Vector Retrieval](https://img.shields.io/badge/Vector_Retrieval-0D1117?style=flat-square)
+![Hallucination Detection](https://img.shields.io/badge/Hallucination_Detection-0D1117?style=flat-square)
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-0D1117?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0D1117?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-0D1117?style=flat-square&logo=ollama&logoColor=white)
+
+**Tools & Frameworks**
+
+![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
+![Jupyter](https://img.shields.io/badge/Jupyter-0D1117?style=flat-square&logo=jupyter&logoColor=F37626)
+![Google Colab](https://img.shields.io/badge/Colab-0D1117?style=flat-square&logo=googlecolab&logoColor=F9AB00)
+![Streamlit](https://img.shields.io/badge/Streamlit-0D1117?style=flat-square&logo=streamlit&logoColor=FF4B4B)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688)
+![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB)
+![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=003B57)
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=4479A1)
+
+---
+
+## 📊 GitHub Activity
 
 <div align="center">
 
-### 🤝 Let's Connect
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=manishreddy1767&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishreddy1767&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
 
-<a href="https://github.com/manishreddy1767">
-  <img src="https://img.shields.io/badge/GitHub-00D4AA?style=for-the-badge&logo=github&logoColor=0f0f23" alt="GitHub"/>
-</a>
+<img src="https://streak-stats.demolab.com?user=manishreddy1767&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
 
-<a href="https://linkedin.com/in/manish-reddy-70ab3b34">
-  <img src="https://img.shields.io/badge/LinkedIn-00D4AA?style=for-the-badge&logo=linkedin&logoColor=0f0f23" alt="LinkedIn"/>
-</a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=manishreddy1767&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" alt="Contribution graph" width="100%" />
 
-<a href="https://manish-reddy.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=google-chrome&logoColor=0f0f23" alt="Portfolio"/>
-</a>
+<img src="https://raw.githubusercontent.com/manishreddy1767/manishreddy1767/output/github-snake-dark.svg" alt="Contribution snake" width="100%" />
 
-<a href="mailto:manishreddy1767@gmail.com">
-  <img src="https://img.shields.io/badge/Email-00D4AA?style=for-the-badge&logo=gmail&logoColor=0f0f23" alt="Email"/>
-</a>
+</div>
 
-<br><br>
+---
 
-📍 **Hyderabad, India** 🇮🇳
+## 📫 Connect
 
-<br><br>
+<div align="center">
 
-**Building today. Learning continuously. Engineering the future with AI.**
+<a href="https://github.com/manishreddy1767"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/manishreddy1767/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+<a href="https://manishreddy1767.github.io/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=githubpages&logoColor=58A6FF" alt="Portfolio" /></a>
+<a href="mailto:manishreddy1767@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0f0f23&height=120&section=footer&animation=fadeIn" width="100%"/>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=manishreddy1767&style=flat-square&color=30363d&label=profile+views" alt="Profile views" />
 
 </div>
