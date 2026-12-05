@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="assets/header.svg" alt="Manish Reddy — Aspiring AI/ML Engineer" width="100%" />
 
@@ -18,10 +18,11 @@ I build and experiment with AI systems, mostly around LLMs, retrieval, and the q
 
 <img src="assets/chips-focus.svg" alt="Areas of focus: RAG, LLM evaluation, hallucination detection, AI agents, local LLM deployment, computer vision, deep learning, ML for software security" width="100%" />
 
-<br/>
-<br/>
+<br/><br/>
 
 <img src="assets/section-projects.svg" alt="featured projects" width="100%" />
+
+### 01 — Claim-Aware Adaptive RAG
 
 <a href="https://github.com/manishreddy1767/claim-aware-adaptive-rag"><img src="assets/card-rag.svg" alt="Claim-Aware Adaptive RAG" width="100%" /></a>
 
@@ -39,7 +40,7 @@ A research-oriented RAG system that answers only from your sources, retrieves ev
 
 | RAGTruth detector (sentence-level) | F1 |
 |:--|:--:|
-| **Fine-tuned verifier** | **0.44** |
+| Fine-tuned verifier | 0.44 |
 | MiniCheck | 0.36 |
 | HHEM | 0.31 |
 
@@ -49,25 +50,7 @@ A research-oriented RAG system that answers only from your sources, retrieves ev
 
 <br/>
 
-<a href="https://github.com/manishreddy1767/codesentinel-ai"><img src="assets/card-codesentinel.svg" alt="CodeSentinel AI" width="100%" /></a>
-
-A vulnerability-detection platform that sits between machine learning and software security: it parses source into code property graphs, runs rule and taint analysis, and scores C/C++ functions with a CodeBERT classifier.
-
-<details>
-<summary><b>Technical highlights</b></summary>
-<br/>
-
-- FastAPI service parsing 13 languages with tree-sitter; AST, CFG and DFG code property graphs
-- CodeBERT classifier trained on PrimeVul: test F1 0.233 and PR-AUC 0.163, measured once on the held-out split, with the length-bias limitation reported openly
-- CLI with SARIF output, a GitHub Action, a pre-commit hook and Docker
-- 899 passing tests
-- Next: GraphCodeBERT and graph neural network models (not implemented yet)
-
-</details>
-
-**[Repository →](https://github.com/manishreddy1767/codesentinel-ai)**
-
-<br/>
+### 02 — DigiMe
 
 <a href="https://github.com/manishreddy1767/DigiMe"><img src="assets/card-digime.svg" alt="DigiMe — Digital Me" width="100%" /></a>
 
@@ -88,6 +71,8 @@ A private, local-first digital human. Chat, memory, speech recognition and speec
 **[Repository →](https://github.com/manishreddy1767/DigiMe)**
 
 <br/>
+
+### 03 — CareNest
 
 <a href="https://github.com/manishreddy1767/CareNest"><img src="assets/card-carenest.svg" alt="CareNest" width="100%" /></a>
 
@@ -110,7 +95,28 @@ A shared place for families to coordinate care for aging parents: medicines, app
 **[Repository →](https://github.com/manishreddy1767/CareNest)**
 
 <br/>
+
+### 04 — CodeSentinel AI
+
+<a href="https://github.com/manishreddy1767/codesentinel-ai"><img src="assets/card-codesentinel.svg" alt="CodeSentinel AI" width="100%" /></a>
+
+A vulnerability-detection platform that sits between machine learning and software security: it parses source into code property graphs, runs rule and taint analysis, and scores C/C++ functions with a CodeBERT classifier.
+
+<details>
+<summary><b>Technical highlights</b></summary>
 <br/>
+
+- FastAPI service parsing 13 languages with tree-sitter; AST, CFG and DFG code property graphs
+- CodeBERT classifier trained on PrimeVul: test F1 0.233 and PR-AUC 0.163, measured once on the held-out split, with the length-bias limitation reported openly
+- CLI with SARIF output, a GitHub Action, a pre-commit hook and Docker
+- 899 passing tests
+- Next: GraphCodeBERT and graph neural network models (not implemented yet)
+
+</details>
+
+**[Repository →](https://github.com/manishreddy1767/codesentinel-ai)**
+
+<br/><br/>
 
 <img src="assets/section-stack.svg" alt="tech stack" width="100%" />
 
@@ -146,29 +152,28 @@ A shared place for families to coordinate care for aging parents: medicines, app
 
 <br/>
 
+<img src="assets/section-activity.svg" alt="github activity" width="100%" />
+
 <div align="center">
 
 <img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%" />
 <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commits" width="49%" />
 
-<img src="https://streak-stats.demolab.com/?user=manishreddy1767&background=0D1117&border=30363D&stroke=30363D&ring=A371F7&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681&border_radius=12" alt="GitHub streak" />
-
-<img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile overview" />
-
-<img src="https://raw.githubusercontent.com/manishreddy1767/manishreddy1767/output/github-snake-dark.svg" alt="Contribution snake" width="100%" />
-
-</div>
-
-<div align="center">
-
-<a href="https://github.com/manishreddy1767"><img height="165" src="https://github-readme-stats.vercel.app/api?username=manishreddy1767&show_icons=true&hide_border=false&border_color=30363d&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=A371F7&border_radius=12" alt="GitHub stats" /></a>
-<a href="https://github.com/manishreddy1767?tab=repositories"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishreddy1767&layout=compact&langs_count=6&hide_border=false&border_color=30363d&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_radius=12" alt="Most used languages" /></a>
+<br/>
 
 <img src="https://streak-stats.demolab.com/?user=manishreddy1767&background=0D1117&border=30363D&stroke=30363D&ring=A371F7&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681&border_radius=12" alt="GitHub streak" />
+
+<br/>
+
+<img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile overview" width="100%" />
+
+<br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=manishreddy1767&bg_color=0D1117&color=8B949E&line=58A6FF&point=A371F7&area=true&area_color=58A6FF&title_color=58A6FF&hide_border=true&radius=12" alt="Contribution activity graph" width="100%" />
 
-<img src="https://raw.githubusercontent.com/manishreddy1767/manishreddy1767/output/github-snake-dark.svg" alt="Contribution snake" width="100%" />
+<br/>
+
+<img src="https://raw.githubusercontent.com/manishreddy1767/manishreddy1767/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%" />
 
 </div>
 
