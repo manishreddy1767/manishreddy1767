@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 230" width="840" height="230" role="img" aria-label="CareNest">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#141A33"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4CC2FF"/><stop offset="1" stop-color="#58A6FF"/></linearGradient>
+<radialGradient id="gl" cx="0.88" cy="0.2" r="0.55"><stop offset="0" stop-color="#58A6FF" stop-opacity="0.20"/><stop offset="1" stop-color="#58A6FF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0.5" y="0.5" width="839" height="229" rx="14" fill="url(#bg)" stroke="#30363D"/>
+<rect x="0.5" y="0.5" width="839" height="229" rx="14" fill="url(#gl)"/>
+<rect x="0" y="26" width="4" height="178" rx="2" fill="url(#ac)"/>
+<text x="36" y="44" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#6E7681">04 <tspan fill="#4CC2FF">/</tspan> full-stack product</text>
+<text x="36" y="86" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="31" font-weight="700" fill="#F0F6FC">CareNest</text>
+<text x="36" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#9DA7B3">Families coordinating care for aging parents: medicines,</text><text x="36" y="141" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#9DA7B3">appointments, tasks, shared costs and emergencies.</text>
+<rect x="36.5" y="180.5" width="78" height="28" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#30363D"/><text x="75.0" y="198.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#C9D1D9">Next.js</text><rect x="122.5" y="180.5" width="101" height="28" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#30363D"/><text x="172.5" y="198.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#C9D1D9">TypeScript</text><rect x="231.5" y="180.5" width="78" height="28" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#30363D"/><text x="270.0" y="198.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#C9D1D9">Drizzle</text><rect x="317.5" y="180.5" width="101" height="28" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#30363D"/><text x="367.5" y="198.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#C9D1D9">PostgreSQL</text><rect x="426.5" y="180.5" width="101" height="28" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#30363D"/><text x="476.5" y="198.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#C9D1D9">Playwright</text>
+<line x1="610" y1="36" x2="610" y2="194" stroke="#30363D"/>
+<text x="725" y="104" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="54" font-weight="700" fill="url(#ac)">4</text>
+<text x="725" y="134" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#C9D1D9">languages · large-text view</text>
+<text x="725" y="156" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#6E7681">EN · HI · TE · TA</text>
+</svg>
