@@ -156,20 +156,11 @@ A vulnerability-detection platform that sits between machine learning and softwa
 
 <div align="center">
 
-<img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%" />
-<img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commits" width="49%" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com/?user=manishreddy1767&background=0D1117&border=30363D&stroke=30363D&ring=A371F7&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681&border_radius=12" alt="GitHub streak" />
 
 <br/>
 
 <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile overview" width="100%" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=manishreddy1767&bg_color=0D1117&color=8B949E&line=58A6FF&point=A371F7&area=true&area_color=58A6FF&title_color=58A6FF&hide_border=true&radius=12" alt="Contribution activity graph" width="100%" />
 
 <br/>
 
