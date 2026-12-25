@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img src="assets/header.svg" alt="Manish Reddy — Aspiring AI/ML Engineer" width="100%" />
 
@@ -22,7 +23,43 @@ I build and experiment with AI systems, mostly around LLMs, retrieval, and the q
 
 <img src="assets/section-projects.svg" alt="featured projects" width="100%" />
 
-### 01 — Claim-Aware Adaptive RAG
+### 01 — CodeSentinel AI
+
+<a href="https://github.com/manishreddy1767/codesentinel-ai"><img src="assets/card-codesentinel.svg" alt="CodeSentinel AI" width="100%" /></a>
+
+A vulnerability-detection platform that sits between machine learning and software security: it parses source into code property graphs, runs rule and taint analysis across 13 programming languages, and scores C/C++ functions using a Hybrid R-GCN V2 model that combines source-code representations with relational graph learning.
+
+<details>
+<summary><b>Technical highlights</b></summary>
+<br/>
+
+- FastAPI service parsing 13 languages with tree-sitter; AST, CFG and DFG code property graphs, static security rules and taint analysis
+- Hybrid R-GCN V2 as the frozen production model, combining source-code representations with relational graph neural networks using PyTorch and PyTorch Geometric
+- Independently trained GATv2 model retained for research and comparative evaluation
+- PrimeVul benchmark with project-disjoint dataset splitting and leakage auditing
+- Validation performance: 54.64% recall at 4.97% FPR, with 26.53% PR-AUC on 15,567 scored functions
+- Held-out evaluation on 17,094 of 22,690 functions, with 89.51% ROC-AUC and 21.58% PR-AUC
+- Interactive web dashboard, CLI with SARIF output, a GitHub Action, a pre-commit hook and Docker
+- Account-isolated scan histories, bounded scan workers, automated regression testing and CI pipelines
+- Graph extraction limitations, function-size bias and false positives documented openly; findings require human review
+
+| PrimeVul held-out evaluation (scored subset) | Score |
+|:--|:--:|
+| ROC-AUC | 0.8951 |
+| PR-AUC | 0.2158 |
+| Recall | 33.50% |
+| Precision | 24.91% |
+| False Positive Rate | 2.40% |
+| Scoring Coverage | 75.34% |
+| Full-source Recall (including unscored functions) | 19.36% |
+
+</details>
+
+**[Repository →](https://github.com/manishreddy1767/codesentinel-ai)**
+
+<br/>
+
+### 02 — Claim-Aware Adaptive RAG
 
 <a href="https://github.com/manishreddy1767/claim-aware-adaptive-rag"><img src="assets/card-rag.svg" alt="Claim-Aware Adaptive RAG" width="100%" /></a>
 
@@ -50,7 +87,7 @@ A research-oriented RAG system that answers only from your sources, retrieves ev
 
 <br/>
 
-### 02 — DigiMe
+### 03 — DigiMe
 
 <a href="https://github.com/manishreddy1767/DigiMe"><img src="assets/card-digime.svg" alt="DigiMe — Digital Me" width="100%" /></a>
 
@@ -72,7 +109,7 @@ A private, local-first digital human. Chat, memory, speech recognition and speec
 
 <br/>
 
-### 03 — CareNest
+### 04 — CareNest
 
 <a href="https://github.com/manishreddy1767/CareNest"><img src="assets/card-carenest.svg" alt="CareNest" width="100%" /></a>
 
@@ -93,28 +130,6 @@ A shared place for families to coordinate care for aging parents: medicines, app
 </details>
 
 **[Repository →](https://github.com/manishreddy1767/CareNest)**
-
-<br/>
-
-### 04 — CodeSentinel AI
-
-<a href="https://github.com/manishreddy1767/codesentinel-ai"><img src="assets/card-codesentinel.svg" alt="CodeSentinel AI" width="100%" /></a>
-
-A vulnerability-detection platform that sits between machine learning and software security: it parses source into code property graphs, runs rule and taint analysis, and scores C/C++ functions with a CodeBERT classifier.
-
-<details>
-<summary><b>Technical highlights</b></summary>
-<br/>
-
-- FastAPI service parsing 13 languages with tree-sitter; AST, CFG and DFG code property graphs
-- CodeBERT classifier trained on PrimeVul: test F1 0.233 and PR-AUC 0.163, measured once on the held-out split, with the length-bias limitation reported openly
-- CLI with SARIF output, a GitHub Action, a pre-commit hook and Docker
-- 899 passing tests
-- Next: GraphCodeBERT and graph neural network models (not implemented yet)
-
-</details>
-
-**[Repository →](https://github.com/manishreddy1767/codesentinel-ai)**
 
 <br/><br/>
 
